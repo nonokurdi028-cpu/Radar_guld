@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gold Radar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1>GOLD RADAR</h1>
+    <div class="status" id="status">connecting...</div>
+  </header>
+
+  <main>
+    <div class="radar-wrap">
+      <canvas id="radar" width="600" height="600"></canvas>
+      <div class="readout">
+        <div class="big" id="distDisplay">--</div>
+        <div class="label">METERS</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="stat">
+        <div class="stat-label">DELTA</div>
+        <div class="stat-value" id="deltaVal">0</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">SIGNAL</div>
+        <div class="stat-value" id="signalVal">0%</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">STATUS</div>
+        <div class="stat-value" id="metalVal">CLEAR</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">UPDATED</div>
+        <div class="stat-value" id="tsVal">--</div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="radar.js"></script>
+</body>
+</html>
